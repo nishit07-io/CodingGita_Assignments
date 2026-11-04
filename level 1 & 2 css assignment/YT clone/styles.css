@@ -1,0 +1,141 @@
+body {
+    display: flex;
+    flex-direction: row;
+    background-color: #181818;
+    color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+aside {
+    background-color: #212121;
+    height: 100vh;
+    width: 240px;
+    padding: 15px;
+    color: white;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+}
+
+.menu, .sub {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.one, .two {
+    border-bottom: 1px solid #3F3F3F;
+}
+
+.three > h5 {
+    color: #AAAAAA;
+}
+
+.bluebutton {
+    background-color: #3DA6FF;
+    height: 5px;
+    width: 5px;
+    border-radius: 50%;
+    margin-left: auto;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    height: 55px;
+    padding: 0 20px;
+    gap: 20px;
+    box-sizing: border-box;
+}
+
+.info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.searchbar {
+    display: flex;
+    border: 1px solid #383838;
+    align-items: center;
+    height: 40px;
+    width: 500px;
+    justify-content: space-between;
+    padding-left: 10px;
+    color: #8D8D8D;
+    box-sizing: border-box;
+}
+
+.searchicon {
+    height: 100%;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #383838;
+}
+
+.video-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 40px 16px;
+    padding: 20px 24px;
+}
+
+.video-card {
+    width: 100%;
+    min-width: 0;
+    cursor: pointer;
+}
+
+.video-thumbnail {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-size: cover;
+    background-position: center;
+    border-radius: 2px;
+    margin-bottom: 10px;
+}
+
+.video-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 21px;
+    margin-bottom: 8px;
+}
+
+.video-channel {
+    color: #AAAAAA;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.video-views {
+    color: #AAAAAA;
+    font-size: 13px;
+}
