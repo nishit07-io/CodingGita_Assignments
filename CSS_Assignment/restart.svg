@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- લાલ બટન ગ્રેડિયન્ટ -->
+    <linearGradient id="redBtnGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ea3939" />
+      <stop offset="100%" stop-color="#c91b1b" />
+    </linearGradient>
+  </defs>
+  
+  <!-- ગોળાકાર ચોરસ બેકગ્રાઉન્ડ (બટન) -->
+  <rect x="5" y="8" width="90" height="84" rx="24" fill="#991111" />
+  <rect x="5" y="5" width="90" height="82" rx="24" fill="url(#redBtnGrad)" stroke="#ffffff" stroke-width="2.5" />
+  
+  <!-- રીસેટ એરો / Circular Arrow -->
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round">
+    <path d="M 50 28 A 22 22 0 1 1 31 38" />
+  </g>
+  <!-- એરો હેડ (તીરનું મુખ) -->
+  <polygon points="31,24 31,42 45,34" fill="#ffffff" />
+</svg>
