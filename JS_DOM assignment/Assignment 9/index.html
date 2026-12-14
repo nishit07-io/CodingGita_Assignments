@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 9 - Random Quote Generator</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; max-width: 500px; }
+    .quote-box { margin: 20px 0; padding: 15px; border-left: 4px solid #333; background: #f4f4f4; }
+    #author { font-style: italic; color: #555; margin-top: 8px; }
+    button { padding: 10px 15px; font-size: 16px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+  <button id="quoteBtn">New Quote</button>
+
+  <div class="quote-box">
+    <p id="quoteText">Click the button to generate a quote.</p>
+    <p id="author"></p>
+  </div>
+
+  <script>
+
+    const quotes = [
+      { text: "The best way to predict the future is to invent it.", author: "Alan Kay" },
+      { text: "Simplicity is the soul of efficiency.", author: "Austin Freeman" },
+      { text: "Code is like humor. When you have to explain it, it’s bad.", author: "Cory House" },
+      { text: "First, solve the problem. Then, write the code.", author: "John Johnson" },
+      { text: "Make it work, make it right, make it fast.", author: "Kent Beck" }
+    ];
+
+    const quoteBtn = document.getElementById("quoteBtn");
+    const quoteText = document.getElementById("quoteText");
+    const authorText = document.getElementById("author");
+
+    quoteBtn.addEventListener("click", function() {
+    
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      const selectedQuote = quotes[randomIndex];
+
+     
+      quoteText.innerHTML = `"${selectedQuote.text}"`;
+      authorText.innerHTML = `— ${selectedQuote.author}`;
+    });
+  </script>
+
+</body>
+</html>

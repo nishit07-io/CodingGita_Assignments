@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #btn{
+            width: 75px;
+            height: 75px;
+            border: 2px black solid;
+        }
+    </style>
+</head>
+<body id="b">
+    <button id="btn">Change Color</button>
+
+    <script defer>
+        let isdark=false;
+        let b=document.getElementById('b')
+        let btn=document.getElementById('btn')
+        btn.addEventListener('click',colorfunc)
+        function colorfunc(){
+            if( ! isdark){
+                b.style.backgroundColor="black"
+                b.style.color="white"
+                btn.style.backgroundColor="white"
+                btn.style.color="black"
+
+                isdark=true
+            }else{
+                b.style.backgroundColor="white"
+                b.style.color="black"
+                btn.style.backgroundColor="black"
+                btn.style.color="white"
+                isdark=false
+            }
+        }
+    </script>
+</body>
+</html>
